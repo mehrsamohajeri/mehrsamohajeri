@@ -34,14 +34,10 @@
 ![](https://github-readme-streak-stats.herokuapp.com/?user=mehrsamohajeri&theme=tokyonight&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=mehrsamohajeri&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-## 📌 Notable Contributions
+## ⭐ Most Starred Projects
 
 <p align="center">
-  <img
-    src="./metrics.svg"
-    alt="GitHub Notable Contributions"
-    width="100%"
-  />
+  <img src="./metrics.svg" alt="Most Starred Projects" width="100%" />
 </p>
 
 ## ✍️ Random Dev Quote
