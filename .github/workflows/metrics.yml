@@ -29,9 +29,9 @@ jobs:
 
           config_timezone: Asia/Tehran
 
-          plugin_notable: yes
-          plugin_notable_from: all
-          plugin_notable_self: yes
-          plugin_notable_repositories: yes
-          plugin_notable_indepth: yes
-          plugin_notable_types: commit,pull_request,issue
+          # Most Starred Repositories
+          plugin_repositories: yes
+          plugin_repositories_starred: 6
+          plugin_repositories_order: starred
+          plugin_repositories_affiliations: owner
+          plugin_repositories_forks: no
