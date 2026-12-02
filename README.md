@@ -8,7 +8,6 @@
 ## 💫 About Me:
 - 💬 Ask me about: **Vue, Nuxt, React, Next, Javascript, Typescript, Python, HTML5, CSS3, Bootstrap, Tailwind, SASS**
 - 📫 How to reach me: **mehrsa.mohajeri2001@gmail.com**
-- 👨‍💻 All of my projects are available at: **[GitHub](https://github.com/mehrsamohajeri)**
 - ⚡ About me: **I'm Mehrsa Mohajeri. A Front-End Developer. Here, you can see my projects and if you have any questions, please ask me. Hope you enjoy ♥️**
 
 ## 🌐 Socials:
