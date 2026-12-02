@@ -42,7 +42,7 @@
     alt="GitHub Notable Contributions"
     width="100%"
   />
-</p>v
+</p>
 
 ## ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
